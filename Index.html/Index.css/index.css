@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+span{
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+    border: 10px;
+}
+.main{
+    background-color: rgb(111, 104, 105);
+    width: 100%;
+    height: 100%;
+    color: maroon;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    width: auto;
+    position: sticky;
+    top: 0;
+    padding: 40px;
+    text-decoration: overline;
+}
+#mainlogo{
+    width: 15vw;
+    height: 30vh;
+    align-items: center;
+}
+.Navigationlinks{
+    background-color: rgb(158, 239, 175);
+    display: flex;
+    font-size:26px;
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+    gap: 40px;
+    color: whitesmoke;
+    position: sticky;
+}
+.CS{
+    background-color: rgb(111, 104, 105);
+    height: 80vh;
+    width: 100vw;
+    padding: 60px;
+}
+h2{
+    text-align: center;
+}
+h4{
+    text-align: center;
+    text-decoration: underline;
+    font-size: 20px;
+    
+}
+h5{
+    text-decoration: underline;
+    font-size: 20px;
+}
+p{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.Registration{
+    background-color: antiquewhite;
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9%;
+    box-shadow: 5px,5px,5px;
+}
+.StudentTable{
+    background-color: aliceblue;
+    width: 100vw;
+    height: 80vh;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+.FirstList{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    width: 40vw;
+    height: 30vh;
+    background-color: rgb(147, 137, 224);
+    border-radius: 10%; 
+}
+.First{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    width: 20vw;
+    height: 30vh;
+    background-color: aquamarine;
+    border-radius: 40px;
+}
+.Contacts{
+    padding: 35px;
+    border-radius: 0;
+    width: 100%;
+    background-color: burlywood;
+    color: whitesmoke;
+    font-size: 20px;
+    flex-direction: column;
+}
